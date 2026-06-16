@@ -9,3 +9,5 @@ Project-Based Learning (PBL) ini dirancang untuk:
 * Menghubungkan network pharmacology dengan validasi struktur berbasis molecular docking
 * Melatih peserta membaca dan menganalisis workflow riset komputasi modern
 * Menghasilkan portfolio riset bioinformatika berbasis GitHub yang siap dikembangkan lebih lanjut
+
+![Contoh Docking](/docking.png "Contoh docking")
